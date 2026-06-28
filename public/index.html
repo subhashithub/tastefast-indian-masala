@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TasteFast | Indian Masala Brand</title>
+    <meta
+      name="description"
+      content="TasteFast brings premium Indian masalas to your kitchen with authentic recipes, natural ingredients, and pan-India delivery."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../src/css/styles.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <a class="brand" href="#home">
+        <span class="brand-mark">TF</span>
+        <span class="brand-name">TASTE<span class="brand-name-accent">FAST</span></span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#features">Why Us</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#contact" class="btn btn-primary">Shop Now</a>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero-content">
+          <p class="eyebrow">Authentic masalas, made for modern kitchens</p>
+          <h1>Bring the soul of Indian spice to every meal.</h1>
+          <p class="hero-text">
+            From everyday curries to weekend feasts, TasteFast delivers rich, aromatic masalas crafted with heritage recipes and modern quality standards.
+          </p>
+          <div class="hero-actions">
+            <a href="#products" class="btn btn-primary">Explore Products</a>
+            <a href="#about" class="btn btn-secondary">Our Story</a>
+          </div>
+          <div class="stats">
+            <div>
+              <strong>50+</strong>
+              <span>Varieties</span>
+            </div>
+            <div>
+              <strong>10K+</strong>
+              <span>Happy Customers</span>
+            </div>
+            <div>
+              <strong>25Y</strong>
+              <span>Experience</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="image-card main-card">
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80" alt="Spices and ingredients on a kitchen table" />
+          </div>
+          <div class="floating-badge rating">
+            <span>★ 4.9</span>
+            <small>Rated by 8k+ users</small>
+          </div>
+          <div class="floating-badge delivery">
+            <span>Free Delivery</span>
+            <small>On orders above ₹499</small>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section features">
+        <div class="section-heading">
+          <p class="eyebrow">Why TasteFast</p>
+          <h2>Crafted for flavor, trusted for quality.</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-icon">🌿</div>
+            <h3>Natural Ingredients</h3>
+            <p>Sun-ripened spices and hand-picked herbs deliver authentic aroma and taste.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">🧪</div>
+            <h3>Lab Tested Quality</h3>
+            <p>Every blend is checked for purity, freshness, and consistent flavor.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">🏺</div>
+            <h3>Heritage Recipes</h3>
+            <p>Traditional kitchen wisdom passed down through generations, packed today.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">🚚</div>
+            <h3>Pan-India Delivery</h3>
+            <p>Fresh spice blends delivered across India with fast and secure shipping.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="products" class="section products">
+        <div class="section-heading row-between">
+          <div>
+            <p class="eyebrow">Popular Picks</p>
+            <h2>Masalas loved by kitchens nationwide.</h2>
+          </div>
+          <div class="filters" role="tablist" aria-label="Product categories">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="daily">Daily</button>
+            <button class="filter-btn" data-filter="gravy">Gravy</button>
+            <button class="filter-btn" data-filter="special">Special</button>
+          </div>
+        </div>
+        <div class="product-grid">
+          <article class="product-card" data-category="daily">
+            <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=600&q=80" alt="Tandoori masala blend" />
+            <div class="product-info">
+              <div class="product-title-row">
+                <h3>Tandoori Masala</h3>
+                <span class="rating">★ 4.8</span>
+              </div>
+              <p>Smoky warmth for barbecue nights and grills.</p>
+              <div class="product-meta">
+                <strong>₹249</strong>
+                <button>Add to Cart</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-category="gravy">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80" alt="Butter chicken masala" />
+            <div class="product-info">
+              <div class="product-title-row">
+                <h3>Butter Chicken Masala</h3>
+                <span class="rating">★ 4.9</span>
+              </div>
+              <p>Rich, creamy spice blend for restaurant-style curries.</p>
+              <div class="product-meta">
+                <strong>₹279</strong>
+                <button>Add to Cart</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-category="special">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=80" alt="Biryani masala" />
+            <div class="product-info">
+              <div class="product-title-row">
+                <h3>Biryani Masala</h3>
+                <span class="rating">★ 4.7</span>
+              </div>
+              <p>Fragrant spice mix for layered, celebratory biryanis.</p>
+              <div class="product-meta">
+                <strong>₹259</strong>
+                <button>Add to Cart</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-category="daily">
+            <img src="https://images.unsplash.com/photo-1498654896293-37aacf113fd9?auto=format&fit=crop&w=600&q=80" alt="Chana masala blend" />
+            <div class="product-info">
+              <div class="product-title-row">
+                <h3>Chana Masala</h3>
+                <span class="rating">★ 4.8</span>
+              </div>
+              <p>Bold and tangy blend made for hearty chickpea dishes.</p>
+              <div class="product-meta">
+                <strong>₹229</strong>
+                <button>Add to Cart</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-category="gravy">
+            <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=600&q=80" alt="Paneer tikka masala" />
+            <div class="product-info">
+              <div class="product-title-row">
+                <h3>Paneer Tikka Masala</h3>
+                <span class="rating">★ 4.9</span>
+              </div>
+              <p>Balanced spice profile for paneer and vegetable curries.</p>
+              <div class="product-meta">
+                <strong>₹269</strong>
+                <button>Add to Cart</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-category="special">
+            <img src="https://images.unsplash.com/photo-1529042410759-befb1204b468?auto=format&fit=crop&w=600&q=80" alt="Garam masala" />
+            <div class="product-info">
+              <div class="product-title-row">
+                <h3>Garam Masala</h3>
+                <span class="rating">★ 4.6</span>
+              </div>
+              <p>Warm, fragrant finish for soups, dals, and festive dishes.</p>
+              <div class="product-meta">
+                <strong>₹219</strong>
+                <button>Add to Cart</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="section about">
+        <div class="about-content">
+          <div class="section-heading">
+            <p class="eyebrow">About TasteFast</p>
+            <h2>More than a spice brand — a promise of homegrown flavor.</h2>
+          </div>
+          <p>
+            TasteFast began with a simple belief: every Indian kitchen deserves spice blends that are fresh, honest, and deeply rooted in tradition. We source the finest ingredients and package them with care to bring premium flavor to your table.
+          </p>
+          <ul class="about-list">
+            <li>Small-batch roasting for deeper aroma</li>
+            <li>Tradition-led recipes refined for everyday ease</li>
+            <li>Trusted by home cooks, chefs, and caterers</li>
+          </ul>
+        </div>
+        <div class="about-collage">
+          <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=600&q=80" alt="A spice blend being prepared" />
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80" alt="Traditional Indian meal with spices" />
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=80" alt="Fresh masala ingredients laid out" />
+        </div>
+      </section>
+
+      <section id="testimonials" class="section testimonials">
+        <div class="section-heading">
+          <p class="eyebrow">Loved Across India</p>
+          <h2>What our customers say.</h2>
+        </div>
+        <div class="testimonial-grid">
+          <article class="testimonial-card">
+            <p>“The biryani masala tastes just like home. Rich, fragrant, and never too overpowering.”</p>
+            <strong>— Neha, Mumbai</strong>
+          </article>
+          <article class="testimonial-card">
+            <p>“Delivery was quick and the quality feels premium. My family asks for TasteFast every week.”</p>
+            <strong>— Arjun, Bengaluru</strong>
+          </article>
+          <article class="testimonial-card">
+            <p>“I love that the ingredients feel natural and the packaging is so elegant.”</p>
+            <strong>— Priya, Hyderabad</strong>
+          </article>
+          <article class="testimonial-card">
+            <p>“The paneer tikka masala is now our weekend staple. Absolutely delicious.”</p>
+            <strong>— Rafiq, Chennai</strong>
+          </article>
+          <article class="testimonial-card">
+            <p>“Their garam masala adds depth to every dish. It’s become a pantry essential.”</p>
+            <strong>— Meera, Pune</strong>
+          </article>
+          <article class="testimonial-card">
+            <p>“I can taste the authenticity in every spoonful. Truly a premium spice brand.”</p>
+            <strong>— Sandeep, Delhi</strong>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="footer">
+      <div class="footer-newsletter">
+        <div>
+          <h3>Get Spice Tips & Exclusive Offers</h3>
+          <p>Subscribe and get 10% off your first TASTEFAST order!</p>
+        </div>
+        <form class="newsletter">
+          <input type="email" placeholder="Enter your email" />
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="brand-footer">
+            <span class="brand-mark">TF</span>
+            <span class="brand-name">TASTE<span class="brand-name-accent">FAST</span></span>
+          </div>
+          <p>Premium spices by Amritesh Foods India Pvt. Ltd. — pure, natural, and crafted with care.</p>
+          <div class="footer-social">
+            <a href="#">&#x1F517;</a>
+            <a href="#">&#x1F4F1;</a>
+            <a href="#">&#x1F4E3;</a>
+          </div>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <a href="#home">Home</a>
+          <a href="#products">Products</a>
+          <a href="#about">About Us</a>
+          <a href="#testimonials">Reviews</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div>
+          <h3>Categories</h3>
+          <a href="#products">Blended Masalas</a>
+          <a href="#products">Single Spices</a>
+          <a href="#products">Special Blends</a>
+          <a href="#products">Gift Hampers</a>
+          <a href="#products">Bulk Orders</a>
+        </div>
+        <div>
+          <h3>Contact Us</h3>
+          <p>Saket Apartment, C-102, Gandhi Nagar, Patna, Bihar – 800013</p>
+          <p>+91 92627 50557</p>
+          <p>amriteshfoodsindia@gmail.com</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 TASTEFast ® — Amritesh Foods India Pvt. Ltd. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="../src/js/script.js"></script>
+  </body>
+</html>
